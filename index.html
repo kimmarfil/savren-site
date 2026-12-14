@@ -62,6 +62,26 @@
   </div>
 </section>
 
+<section class="try" id="try">
+  <div class="wrap">
+    <div class="try-in">
+      <div class="try-copy">
+        <p class="kicker">Try your number</p>
+        <h2>How much is safe to spend?</h2>
+        <p>Put in rough numbers and see what’s left after bills and saving. It works only on this page: nothing is sent or saved.</p>
+        <p class="try-after">Savren works this out with your real bills and their dates, every payday.</p>
+      </div>
+      <form class="calc" data-locale="en-US" data-cur="USD" data-lang="en" novalidate onsubmit="return false">
+        <label>Take-home pay each payday<input type="text" inputmode="decimal" name="pay" value="1850" autocomplete="off"></label>
+        <fieldset><legend>How often you’re paid</legend><div class="seg"><label><input type="radio" name="often" value="52"><span>Every week</span></label><label><input type="radio" name="often" value="26" checked><span>Every 2 weeks</span></label><label><input type="radio" name="often" value="24"><span>Twice a month</span></label><label><input type="radio" name="often" value="12"><span>Once a month</span></label></div></fieldset>
+        <label>Bills each month<input type="text" inputmode="decimal" name="bills" value="2265" autocomplete="off"></label>
+        <label>What you want to save each payday<input type="text" inputmode="decimal" name="save" value="250" autocomplete="off"></label>
+        <output class="calc-out" aria-live="polite"><span class="calc-l">Safe to spend each payday</span><strong class="calc-big"></strong><span class="calc-s"></span></output>
+      </form>
+    </div>
+  </div>
+</section>
+
 <section class="features" id="features">
   <div class="wrap">
     <div class="feature">
